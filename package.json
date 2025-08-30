@@ -1,0 +1,18 @@
+{
+  "name": "mongodbdemo",
+  "version": "1.0.0",
+  "description": "a basic app to deploye how to work this.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "node"
+  ],
+  "author": "Anjali kumari",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  }
+}
